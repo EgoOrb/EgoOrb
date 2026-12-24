@@ -1,4 +1,8 @@
-## Hi there 👋
+![A screenshot of the video game EarthBound, depicting the main characters fighting an enemy known as the Ego Orb](oddities-surrounding-the-ego-orb-v0-zwwxb1zlwfhh1.webp)
+
+# Alex Beck
+* West Chester University '25 graduate
+* Currently looking for work
 
 <!--
 **EgoOrb/EgoOrb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
